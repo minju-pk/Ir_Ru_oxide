@@ -1,0 +1,40 @@
+{
+  "mc_dir": "../Ir_Ru_oxide/MC_150cases_20261027",
+  "n_runs": 150,
+  "n_frames": 107713,
+  "n_adaptive_frames": 10032,
+  "n_rows": {
+    "per_frame": 107713,
+    "layer_profile": 1484397,
+    "sro_region": 1077130,
+    "sro_layer": 9672614,
+    "shell_pairs": 12810,
+    "domain_layer": 2968794,
+    "domain_graph": 1995
+  },
+  "params": {
+    "cation_species": [
+      "Ir",
+      "Ru"
+    ],
+    "n_surf_layers": 1,
+    "n_sub_layers": 1,
+    "vacuum_gap_threshold": 5.0,
+    "layer_gap_threshold": 0.5
+  },
+  "sro_params": {
+    "r_max_inplane": 6.6,
+    "r_max_inter": 6.0,
+    "tol": 0.18,
+    "n_shell": 2,
+    "dlayer_max": 3
+  },
+  "domain_params": {
+    "k": 4,
+    "tie_tol": 0.18,
+    "r_cut": 9.5
+  },
+  "generated_at": "2026-11-24 19:45:29",
+  "module": "descriptors_v2",
+  "note": "run 하나 = (case_id, run_id). 프레임 = accepted_states.xyz의 수락 프레임 전부(adaptive 포함). step_from ~ step_to = 그 프레임이 점유한 MC step 구간, energy = 프레임 헤더 에너지 = E_A_after_step_eV (1e-6 eV 이내 확인). occ_sha256 = 원자 순서대로 Ir 0 · Ru 1 · O 2 바이트의 sha256. sro_region.csv + sro_layer.csv.gz = run_descriptors_v2.py의 sro_long.csv와 같은 열 · 내용."
+}
