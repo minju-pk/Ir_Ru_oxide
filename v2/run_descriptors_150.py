@@ -49,7 +49,7 @@ from run_descriptors_v2 import (PARAMS, SRO_PARAMS, DOMAIN_PARAMS, CASE_RE,  # n
 NEW_CASE_RE = re.compile(
     r"(?P<facet>\d{3})_(?P<surf_id>S\d+)_(?P<o_condition>[A-Za-z]+)_Ir(?P<x>\d+)$")
 
-# 협업 연구실 occupation_sha256과 같은 규칙: 원자 순서대로 Ir = 0 · Ru = 1 · O = 2 바이트의 sha256
+# MC 결과의 occupation_sha256과 같은 규칙: 원자 순서대로 Ir = 0 · Ru = 1 · O = 2 바이트의 sha256
 OCC_CODE = {"Ir": 0, "Ru": 1, "O": 2}
 
 OUT_FILES = ("per_frame.csv", "layer_profile.csv", "sro_region.csv", "sro_layer.csv.gz",
