@@ -32,3 +32,12 @@ v2/feedback_20261006/03_summary_map/fig_B1_tail.png
 v2/feedback_20261006/03_summary_map/fig_B1_notail.png
 v2/feedback_20261006/03_summary_map/fig_B2.png
 v2/feedback_20261006/03_summary_map/plot_B2_map.py
+
+# 2026-12 업데이트: 정의가 확정되지 않은 검토용 분석은 올리지 않음 (서버에만 둠)
+v2/feedback_20261103/110_site_preference/
+v2/feedback_20261103/111_paired_layers/
+v2/feedback_20261103/3d_domain/
+v2/feedback_20261103/3d_alpha/bulk_alpha3d.*
+v2/plot_150/111_paired/
+v2/plot_150/plot_slides.py
+v2/plot_150/figures_slides/
